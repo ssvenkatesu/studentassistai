@@ -1,0 +1,9 @@
+smolagents
+openai
+pymongo
+python-dotenv
+pydantic
+fastapi
+uvicorn
+gradio
+requests

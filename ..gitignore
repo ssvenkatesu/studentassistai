@@ -1,0 +1,4 @@
+# Environment & Virtual Environments
+/env/
+/venv/
+/_pycache__/
