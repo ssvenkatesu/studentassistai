@@ -1,4 +1,12 @@
-# Environment & Virtual Environments
-/env/
-/venv/
-/_pycache__/
+# Environment files
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
